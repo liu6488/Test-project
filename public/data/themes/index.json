@@ -1,0 +1,14 @@
+{
+  "themes": [
+    {
+      "themeId": "career",
+      "configPath": "./career.json",
+      "questionBankPath": "./career.questions.json"
+    },
+    {
+      "themeId": "city",
+      "configPath": "./city.json",
+      "questionBankPath": "./city.questions.json"
+    }
+  ]
+}

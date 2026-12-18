@@ -1,0 +1,167 @@
+{
+  "themeId": "city",
+  "themeName": "城市生活适配测评",
+  "description": "从生活节奏、生活成本、发展机会、社交归属与环境偏好等方面，帮助你梳理适合自己的城市生活方式。结果不替代对收入、房价、家庭与政策等现实条件的判断。",
+  "estimatedMinutes": 6,
+  "questionCount": 25,
+  "scale": {
+    "type": "likert_5",
+    "options": [
+      { "value": 1, "label": "完全不像我" },
+      { "value": 2, "label": "不太像我" },
+      { "value": 3, "label": "一般 / 不确定" },
+      { "value": 4, "label": "比较像我" },
+      { "value": 5, "label": "非常像我" }
+    ]
+  },
+  "dimensions": [
+    {
+      "dimensionId": "city_pace",
+      "dimensionName": "节奏偏好",
+      "weight": 1.1,
+      "description": "对快节奏、高密度日程与变化速度的偏好。",
+      "copy": {
+        "what": "这一维度反映你对生活与工作节奏快慢的偏好。",
+        "high": "你更容易在节奏快、信息密度高的环境中保持投入，也能接受频繁变化。",
+        "medium": "你能适应中等节奏，在忙碌与松弛之间都需要一定空间。",
+        "low": "你更偏好节奏平缓、可预期的生活，不希望长期处于赶时间状态。",
+        "advantage": "面对高强度与快速变化，你更容易保持行动力和兴奋感。",
+        "risk": "长期高压节奏下，你可能忽略休息与恢复的信号。"
+      }
+    },
+    {
+      "dimensionId": "city_cost",
+      "dimensionName": "成本敏感",
+      "weight": 1.0,
+      "description": "对居住成本、日常开销与性价比的关注程度。",
+      "copy": {
+        "what": "这一维度反映你把生活成本纳入决策时所占的权重。",
+        "high": "你会认真计算居住与日常开销，愿意为更可控的支出做取舍。",
+        "medium": "你会在预算与体验之间权衡，不做极端选择。",
+        "low": "你相对更看重体验与机会，对开销的敏感度不高。",
+        "advantage": "你对开支有清晰判断，更容易维持长期可持续的生活方式。",
+        "risk": "过度压低成本时，可能牺牲你同样看重的机会或体验。"
+      }
+    },
+    {
+      "dimensionId": "city_opportunity",
+      "dimensionName": "机会导向",
+      "weight": 1.2,
+      "description": "对行业机会、职业密度与成长资源的重视程度。",
+      "copy": {
+        "what": "这一维度反映你把职业与发展机会放在城市选择中的权重。",
+        "high": "你倾向把行业密度、岗位选择和学习资源放在决策前列。",
+        "medium": "你既看机会也看生活，希望两者达到可以接受的组合。",
+        "low": "你相对更在意生活本身的质量，不希望机会成为唯一标准。",
+        "advantage": "在机会密集的环境中，你更容易获得尝试和切换的空间。",
+        "risk": "只看机会时，可能低估生活成本与适应压力带来的影响。"
+      }
+    },
+    {
+      "dimensionId": "city_social",
+      "dimensionName": "关系归属",
+      "weight": 1.0,
+      "description": "对亲友距离、社区连接与家庭支持的重视程度。",
+      "copy": {
+        "what": "这一维度反映人际关系与归属感在你城市选择中的分量。",
+        "high": "你重视与亲友保持近距离，也愿意投入社区关系经营。",
+        "medium": "你希望有一定社交连接，但也可以接受重新建立关系。",
+        "low": "你相对独立，对新环境的社交重建需求不高。",
+        "advantage": "稳定的关系网络能在变化时提供实际与情绪支持。",
+        "risk": "过度依赖既有关系，可能限制你对新机会的探索范围。"
+      }
+    },
+    {
+      "dimensionId": "city_environment",
+      "dimensionName": "环境宜居",
+      "weight": 1.0,
+      "description": "对自然环境、通勤便利与公共空间的偏好。",
+      "copy": {
+        "what": "这一维度反映你对居住环境与日常便利程度的偏好。",
+        "high": "你在意空气、绿化、步行体验和通勤时间，愿意为舒适度做选择。",
+        "medium": "你希望环境过得去，同时接受一定的城市不便。",
+        "low": "你对环境细节要求不高，更看重其他因素。",
+        "advantage": "对环境有清晰偏好，有助于你找到能长期稳定生活的地方。",
+        "risk": "若忽视通勤与环境，日常消耗可能逐渐累积成负担。"
+      }
+    }
+  ],
+  "directions": [
+    {
+      "directionId": "fast_growth",
+      "directionName": "机会优先型城市",
+      "description": "节奏快、机会密度高、行业切换空间大的城市，适合把职业成长放在前列的人。",
+      "dimensionWeights": {
+        "city_opportunity": 1.6,
+        "city_pace": 1.2,
+        "city_cost": 0.6,
+        "city_social": 0.5,
+        "city_environment": 0.5
+      },
+      "suitableEnvironment": "产业集群明确、岗位流动快、学习资源密集的城市。",
+      "requiredSkills": "快速适应、信息搜集、在变化中保持节奏的能力。",
+      "realExperience": "列出 2-3 个候选城市的岗位数量与行业分布，做一次对照表。"
+    },
+    {
+      "directionId": "balanced_city",
+      "directionName": "均衡生活型城市",
+      "description": "机会与生活成本相对平衡，适合希望兼顾发展与日常质量的人。",
+      "dimensionWeights": {
+        "city_opportunity": 1.1,
+        "city_cost": 1.1,
+        "city_environment": 1.1,
+        "city_pace": 0.9,
+        "city_social": 0.8
+      },
+      "suitableEnvironment": "有一定产业基础、生活成本可控、通勤压力适中的城市。",
+      "requiredSkills": "权衡取舍、把模糊偏好转成可比较指标的能力。",
+      "realExperience": "用同一套评分表给 2-3 个城市打分，看看差距出现在哪些维度。"
+    },
+    {
+      "directionId": "community_city",
+      "directionName": "关系归属型城市",
+      "description": "亲友与社区连接更紧密，适合重视家庭支持与稳定关系的人。",
+      "dimensionWeights": {
+        "city_social": 1.6,
+        "city_environment": 1.0,
+        "city_cost": 0.9,
+        "city_pace": 0.6,
+        "city_opportunity": 0.6
+      },
+      "suitableEnvironment": "熟人网络稳定、生活半径清晰、社区活动丰富的城市或区域。",
+      "requiredSkills": "关系维护、在新环境中主动建立连接的能力。",
+      "realExperience": "访谈一位已在此类城市生活的人，了解其真实日常与支持来源。"
+    },
+    {
+      "directionId": "efficient_city",
+      "directionName": "成本友好型城市",
+      "description": "居住与日常开销更可控，适合把长期财务可持续性放在前列的人。",
+      "dimensionWeights": {
+        "city_cost": 1.6,
+        "city_environment": 0.9,
+        "city_social": 0.8,
+        "city_opportunity": 0.7,
+        "city_pace": 0.6
+      },
+      "suitableEnvironment": "房价与租金相对可控、基本公共服务稳定的城市。",
+      "requiredSkills": "预算规划、区分必要开销与可选开销的能力。",
+      "realExperience": "按真实房租、通勤与日常开销做一份月度预算对比。"
+    }
+  ],
+  "levels": [
+    { "key": "low", "label": "偏低", "min": 1.0, "max": 1.8 },
+    { "key": "mediumLow", "label": "中等偏低", "min": 1.81, "max": 2.6 },
+    { "key": "medium", "label": "中等", "min": 2.61, "max": 3.4 },
+    { "key": "mediumHigh", "label": "中等偏高", "min": 3.41, "max": 4.2 },
+    { "key": "high", "label": "偏高", "min": 4.21, "max": 5.0 }
+  ],
+  "actions": [
+    "选出 2-3 个候选城市，用同一份评分表对比岗位、成本、通勤与生活成本。",
+    "为每座城市做一次真实月度预算估算，包含房租、通勤和日常开销。",
+    "访谈一位在当地生活过的人，重点问日常体验而不是印象。",
+    "如果可能，安排一次短期实地体验，感受通勤与生活半径。",
+    "一个月后重新测评，对比结果是否变化，并写下变化的原因。"
+  ],
+  "reportTemplateId": "city_report_v1",
+  "version": "1.0.0"
+}

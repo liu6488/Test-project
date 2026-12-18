@@ -1,0 +1,50 @@
+{
+  "themeId": "city",
+  "version": "1.0.0",
+  "questions": [
+    { "questionId": "city_q_001", "themeId": "city", "dimensionId": "city_pace", "questionText": "我喜欢节奏快、安排紧凑的生活。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["节奏偏好", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_002", "themeId": "city", "dimensionId": "city_pace", "questionText": "我能适应频繁变化和新任务。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["节奏偏好", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_003", "themeId": "city", "dimensionId": "city_pace", "questionText": "我对高密度日程并不排斥。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["节奏偏好", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_004", "themeId": "city", "dimensionId": "city_pace", "questionText": "我享受多个事项并行推进的感觉。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["节奏偏好", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_005", "themeId": "city", "dimensionId": "city_pace", "questionText": "我愿意为机会接受更紧凑的时间安排。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["节奏偏好", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_006", "themeId": "city", "dimensionId": "city_pace", "questionText": "我更喜欢每天留有大块空白时间。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["节奏偏好", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_007", "themeId": "city", "dimensionId": "city_pace", "questionText": "我不喜欢日程被安排得很满。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["节奏偏好", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_008", "themeId": "city", "dimensionId": "city_pace", "questionText": "我更偏好稳定少变的生活节奏。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["节奏偏好", "反向"], "version": "1.0.0" },
+
+    { "questionId": "city_q_009", "themeId": "city", "dimensionId": "city_cost", "questionText": "我会认真计算居住成本。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["成本敏感", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_010", "themeId": "city", "dimensionId": "city_cost", "questionText": "我希望日常开销保持在可控范围。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["成本敏感", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_011", "themeId": "city", "dimensionId": "city_cost", "questionText": "我愿意为节省成本调整生活方式。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["成本敏感", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_012", "themeId": "city", "dimensionId": "city_cost", "questionText": "我会比较不同城市的物价水平。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["成本敏感", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_013", "themeId": "city", "dimensionId": "city_cost", "questionText": "我把长期财务可持续性看得很重。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["成本敏感", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_014", "themeId": "city", "dimensionId": "city_cost", "questionText": "我更愿意为体验花钱，不太算账。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["成本敏感", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_015", "themeId": "city", "dimensionId": "city_cost", "questionText": "我对房租高低不太在意。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["成本敏感", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_016", "themeId": "city", "dimensionId": "city_cost", "questionText": "成本高低很少影响我的选择。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["成本敏感", "反向"], "version": "1.0.0" },
+
+    { "questionId": "city_q_017", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我把工作机会多少放在城市选择前列。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["机会导向", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_018", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我重视所在行业是否集中。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["机会导向", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_019", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我愿意为更多发展机会迁移。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["机会导向", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_020", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我关注一座城市的学习与成长资源。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["机会导向", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_021", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我希望保留切换岗位或方向的可能性。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["机会导向", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_022", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我更在意生活本身，机会多少无所谓。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["机会导向", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_023", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "岗位选择多少对我的影响不大。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["机会导向", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_024", "themeId": "city", "dimensionId": "city_opportunity", "questionText": "我不太关注当地的行业发展情况。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["机会导向", "反向"], "version": "1.0.0" },
+
+    { "questionId": "city_q_025", "themeId": "city", "dimensionId": "city_social", "questionText": "我希望离亲友更近一些。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["关系归属", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_026", "themeId": "city", "dimensionId": "city_social", "questionText": "我重视在新城市建立稳定关系。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["关系归属", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_027", "themeId": "city", "dimensionId": "city_social", "questionText": "家人的支持对我很重要。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["关系归属", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_028", "themeId": "city", "dimensionId": "city_social", "questionText": "我喜欢有熟悉的社区和生活圈。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["关系归属", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_029", "themeId": "city", "dimensionId": "city_social", "questionText": "我愿意花时间维护重要的人际关系。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["关系归属", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_030", "themeId": "city", "dimensionId": "city_social", "questionText": "我更享受独立生活，不太需要身边有熟人。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["关系归属", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_031", "themeId": "city", "dimensionId": "city_social", "questionText": "换个陌生环境对我来说没什么负担。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["关系归属", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_032", "themeId": "city", "dimensionId": "city_social", "questionText": "亲友距离远近不太影响我的决定。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["关系归属", "反向"], "version": "1.0.0" },
+
+    { "questionId": "city_q_033", "themeId": "city", "dimensionId": "city_environment", "questionText": "我在意居住地的自然环境。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["环境宜居", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_034", "themeId": "city", "dimensionId": "city_environment", "questionText": "我希望通勤时间在可接受范围内。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["环境宜居", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_035", "themeId": "city", "dimensionId": "city_environment", "questionText": "我喜欢有步行友好和公共空间的地方。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["环境宜居", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_036", "themeId": "city", "dimensionId": "city_environment", "questionText": "空气和绿化会影响我的选择。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["环境宜居", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_037", "themeId": "city", "dimensionId": "city_environment", "questionText": "我愿意为生活环境舒适做取舍。", "scaleType": "likert_5", "reverseScored": false, "weight": 1.0, "tags": ["环境宜居", "正向"], "version": "1.0.0" },
+    { "questionId": "city_q_038", "themeId": "city", "dimensionId": "city_environment", "questionText": "环境细节对我的影响不大。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["环境宜居", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_039", "themeId": "city", "dimensionId": "city_environment", "questionText": "通勤长短我基本不在意。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["环境宜居", "反向"], "version": "1.0.0" },
+    { "questionId": "city_q_040", "themeId": "city", "dimensionId": "city_environment", "questionText": "我对城市景观没什么要求。", "scaleType": "likert_5", "reverseScored": true, "weight": 1.0, "tags": ["环境宜居", "反向"], "version": "1.0.0" }
+  ]
+}

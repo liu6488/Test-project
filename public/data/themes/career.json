@@ -1,0 +1,217 @@
+{
+  "themeId": "career",
+  "themeName": "职业方向适配测评",
+  "description": "基于职业兴趣、人格倾向、职业价值观与工作方式偏好，帮助你探索可能适合的职业方向。结果仅作自我探索参考，不构成职业结论。",
+  "estimatedMinutes": 8,
+  "questionCount": 36,
+  "scale": {
+    "type": "likert_5",
+    "options": [
+      { "value": 1, "label": "完全不像我" },
+      { "value": 2, "label": "不太像我" },
+      { "value": 3, "label": "一般 / 不确定" },
+      { "value": 4, "label": "比较像我" },
+      { "value": 5, "label": "非常像我" }
+    ]
+  },
+  "dimensions": [
+    {
+      "dimensionId": "interest_realistic",
+      "dimensionName": "实践动手",
+      "weight": 1.0,
+      "description": "喜欢动手操作、工具使用、户外实践和具体任务。",
+      "copy": {
+        "what": "这一维度反映你对具体操作、工具使用和现场实践类任务的偏好。",
+        "high": "你更愿意通过亲手操作来理解和解决问题，对具体、可见的成果更有动力。",
+        "medium": "你对动手类任务有一定兴趣，也愿意在需要时投入具体实践。",
+        "low": "你相对更偏好概念、信息或人际层面的工作，而不是大量亲手操作。",
+        "advantage": "面对需要落地执行的任务时，你通常更愿意深入细节并推进到可验证的结果。",
+        "risk": "当工作长期停留在抽象讨论、缺少具体反馈时，你可能会感到动力下降。"
+      }
+    },
+    {
+      "dimensionId": "interest_investigative",
+      "dimensionName": "研究分析",
+      "weight": 1.2,
+      "description": "喜欢分析、研究、探索规律和解决复杂问题。",
+      "copy": {
+        "what": "这一维度反映你对分析、推理、验证和探究规律的偏好。",
+        "high": "你倾向于追问现象背后的原因，愿意花时间收集证据并验证想法。",
+        "medium": "你对分析和研究有一定兴趣，可以在需要时投入较深入的思考。",
+        "low": "你相对更喜欢直接行动或与人互动，而不是长时间独立钻研。",
+        "advantage": "面对信息复杂、需要判断的问题，你更可能先厘清逻辑再下结论。",
+        "risk": "在信息不完整、必须快速决策的场景里，你可能因为想再确认一次而放慢节奏。"
+      }
+    },
+    {
+      "dimensionId": "interest_artistic",
+      "dimensionName": "创意表达",
+      "weight": 1.0,
+      "description": "喜欢创作、表达、审美、想象和自由发挥。",
+      "copy": {
+        "what": "这一维度反映你对创作、审美表达和非标准化任务的偏好。",
+        "high": "你在开放、允许发挥的任务中更容易投入，重视表达的独特性与美感。",
+        "medium": "你能在规范与创意之间切换，接受一定程度的自由发挥空间。",
+        "low": "你相对更偏好明确的规则与边界，对纯开放式创作兴趣一般。",
+        "advantage": "需要新想法或多元表达时，你更可能提出不同的思路。",
+        "risk": "在高度标准化、重复度高的流程中，你可能需要额外寻找意义感。"
+      }
+    },
+    {
+      "dimensionId": "interest_social",
+      "dimensionName": "助人协作",
+      "weight": 1.0,
+      "description": "喜欢帮助他人、沟通、教育、服务和协作。",
+      "copy": {
+        "what": "这一维度反映你对人际沟通、支持他人和团队协作的偏好。",
+        "high": "你在与人交流、支持和协作中更容易获得满足感，也愿意投入关系维护。",
+        "medium": "你既能与人协作，也能接受一定时间的独立工作。",
+        "low": "你相对更偏好独立完成任务，对高频人际互动的需求不高。",
+        "advantage": "在需要倾听、解释和协调的场景中，你更容易建立信任。",
+        "risk": "当工作几乎不需要人际互动时，你可能会觉得缺少价值反馈。"
+      }
+    },
+    {
+      "dimensionId": "interest_enterprising",
+      "dimensionName": "组织推动",
+      "weight": 1.0,
+      "description": "喜欢组织、说服、推动、管理和目标达成。",
+      "copy": {
+        "what": "这一维度反映你对主导、说服、争取资源和推动目标的偏好。",
+        "high": "你愿意承担发起和推动的角色，对影响他人和达成目标有较强动力。",
+        "medium": "你在需要时愿意牵头，但不追求持续处于主导位置。",
+        "low": "你相对更愿意作为稳定的执行或支持角色，对主导和竞争兴趣一般。",
+        "advantage": "在需要把分散资源组织起来的场景中，你更可能主动承担推动责任。",
+        "risk": "若长期缺少可以影响结果的空间，你可能会感到受限。"
+      }
+    },
+    {
+      "dimensionId": "interest_conventional",
+      "dimensionName": "规范执行",
+      "weight": 1.0,
+      "description": "喜欢规范、流程、数据、整理和稳定执行。",
+      "copy": {
+        "what": "这一维度反映你对清晰流程、细节核对和有序推进的偏好。",
+        "high": "你在结构明确、步骤清晰的任务中更感稳定，愿意投入细节与核对。",
+        "medium": "你能适应一定流程，也能接受局部的灵活调整。",
+        "low": "你相对更偏好灵活变化，对固定流程和反复核对的耐心有限。",
+        "advantage": "在需要准确、可追溯和稳定交付的任务中，你更容易保持质量。",
+        "risk": "当规则频繁变动或流程不清晰时，你可能需要额外的适应时间。"
+      }
+    }
+  ],
+  "directions": [
+    {
+      "directionId": "research_analysis",
+      "directionName": "研究分析型方向",
+      "description": "适合需要观察、分析、推理、数据处理和持续学习的工作，如数据分析、研究、产品研究、技术攻关等。",
+      "dimensionWeights": {
+        "interest_investigative": 1.6,
+        "interest_conventional": 1.1,
+        "interest_realistic": 0.8,
+        "interest_artistic": 0.6,
+        "interest_social": 0.4,
+        "interest_enterprising": 0.4
+      },
+      "suitableEnvironment": "问题定义较清晰、允许深入钻研、重视证据与逻辑的团队。",
+      "requiredSkills": "信息检索、数据分析、结构化表达、把结论讲清楚的能力。",
+      "realExperience": "找一份真实数据集做一次完整分析并写出结论；或访谈一位从业者了解其日常决策方式。"
+    },
+    {
+      "directionId": "hands_on_engineering",
+      "directionName": "动手实践型方向",
+      "description": "适合需要现场操作、设备工具、具体交付的工作，如工程实施、运维、制造、现场服务等。",
+      "dimensionWeights": {
+        "interest_realistic": 1.6,
+        "interest_investigative": 1.0,
+        "interest_conventional": 0.9,
+        "interest_enterprising": 0.5,
+        "interest_artistic": 0.4,
+        "interest_social": 0.4
+      },
+      "suitableEnvironment": "有明确现场和交付物、能快速看到操作结果的场景。",
+      "requiredSkills": "工具使用、现场判断、安全规范、故障排查。",
+      "realExperience": "参与一次需要动手的短期项目或志愿活动，记录你解决问题的方式。"
+    },
+    {
+      "directionId": "creative_expression",
+      "directionName": "创意表达型方向",
+      "description": "适合需要内容创作、视觉表达、设计构思的工作，如设计、内容、品牌、创意策划等。",
+      "dimensionWeights": {
+        "interest_artistic": 1.6,
+        "interest_social": 0.8,
+        "interest_enterprising": 0.8,
+        "interest_investigative": 0.5,
+        "interest_conventional": 0.4,
+        "interest_realistic": 0.3
+      },
+      "suitableEnvironment": "允许试错、重视作品与审美判断的团队。",
+      "requiredSkills": "基础表达工具、审美判断、把想法转化为作品的能力。",
+      "realExperience": "围绕一个主题独立完成一件小作品，并请他人给出具体反馈。"
+    },
+    {
+      "directionId": "people_support",
+      "directionName": "助人服务型方向",
+      "description": "适合需要沟通、支持、教育和协作的工作，如教育、咨询、客户成功、社群运营等。",
+      "dimensionWeights": {
+        "interest_social": 1.6,
+        "interest_enterprising": 0.9,
+        "interest_artistic": 0.7,
+        "interest_conventional": 0.5,
+        "interest_investigative": 0.4,
+        "interest_realistic": 0.3
+      },
+      "suitableEnvironment": "重视关系质量、鼓励协作与知识分享的场景。",
+      "requiredSkills": "倾听、清晰表达、共情、冲突处理。",
+      "realExperience": "做一次真实的用户或从业者访谈，练习把对方的需求复述清楚。"
+    },
+    {
+      "directionId": "leadership_business",
+      "directionName": "组织推动型方向",
+      "description": "适合需要牵头、协调资源、推动目标和结果达成的工作，如项目管理、运营、商务、创业实践等。",
+      "dimensionWeights": {
+        "interest_enterprising": 1.6,
+        "interest_social": 1.1,
+        "interest_conventional": 0.8,
+        "interest_investigative": 0.6,
+        "interest_artistic": 0.5,
+        "interest_realistic": 0.4
+      },
+      "suitableEnvironment": "目标明确、授权充分、结果可衡量的团队。",
+      "requiredSkills": "目标拆解、沟通协调、优先级判断、复盘。",
+      "realExperience": "牵头完成一次小型活动或项目，从立项到复盘走完整流程。"
+    },
+    {
+      "directionId": "structured_operations",
+      "directionName": "规范运营型方向",
+      "description": "适合需要流程、数据、准确执行和稳定交付的工作，如财务、行政、质量管理、流程运营等。",
+      "dimensionWeights": {
+        "interest_conventional": 1.6,
+        "interest_realistic": 1.0,
+        "interest_investigative": 0.9,
+        "interest_enterprising": 0.6,
+        "interest_social": 0.4,
+        "interest_artistic": 0.3
+      },
+      "suitableEnvironment": "制度清晰、职责明确、重视准确与合规的场景。",
+      "requiredSkills": "数据核对、流程梳理、文档规范、稳定执行。",
+      "realExperience": "用表格梳理一个真实流程的步骤与风险点，并和从业者对照。"
+    }
+  ],
+  "levels": [
+    { "key": "low", "label": "偏低", "min": 1.0, "max": 1.8 },
+    { "key": "mediumLow", "label": "中等偏低", "min": 1.81, "max": 2.6 },
+    { "key": "medium", "label": "中等", "min": 2.61, "max": 3.4 },
+    { "key": "mediumHigh", "label": "中等偏高", "min": 3.41, "max": 4.2 },
+    { "key": "high", "label": "偏高", "min": 4.21, "max": 5.0 }
+  ],
+  "actions": [
+    "选一个匹配度较高的方向，完成 1 次目标岗位从业者访谈，记录对方一天的真实工作。",
+    "列出该方向的 5 项核心技能，标记自己已具备与待补的部分。",
+    "参加一次实习、兼职、开源项目或模拟实践，用真实反馈检验兴趣。",
+    "一个月后用相同主题重新测评，对比结果是否稳定，观察变化原因。",
+    "如果结果与现实选择冲突，带上报告与职业规划师或信任的人讨论。"
+  ],
+  "reportTemplateId": "career_report_v1",
+  "version": "1.0.0"
+}
